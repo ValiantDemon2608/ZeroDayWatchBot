@@ -1,0 +1,44 @@
+{
+  "users": {
+    "6693556271": {
+      "id": "6693556271",
+      "username": "ValiantDemon2608",
+      "first_name": "Величайший",
+      "last_name": null,
+      "first_seen": "2025-12-11T16:49:04.274877",
+      "last_activity": "2025-12-11T16:53:24.560289"
+    },
+    "5560393002": {
+      "id": "5560393002",
+      "username": "GrigoryGoose",
+      "first_name": "Добрый",
+      "last_name": "Дед",
+      "first_seen": "2025-11-30T18:43:25.616850",
+      "last_activity": "2025-11-30T18:43:25.616859"
+    },
+    "1673933641": {
+      "id": "1673933641",
+      "username": "rzsctf",
+      "first_name": "Милана",
+      "last_name": null,
+      "first_seen": "2025-12-01T20:57:30.981993",
+      "last_activity": "2025-12-02T11:08:44.889476"
+    },
+    "1394566375": {
+      "id": "1394566375",
+      "username": "DumaPudr",
+      "first_name": "Hurt",
+      "last_name": null,
+      "first_seen": "2025-12-01T21:00:23.555064",
+      "last_activity": "2025-12-01T21:00:23.555069"
+    },
+    "6040961836": {
+      "id": "6040961836",
+      "username": "AliceBaird",
+      "first_name": "Алиса",
+      "last_name": null,
+      "first_seen": "2025-12-01T23:16:38.984233",
+      "last_activity": "2025-12-01T23:16:38.984244"
+    }
+  }
+}
